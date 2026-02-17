@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "WoulfAI",
+    "slug": "woulfai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "woulfai",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#06080D",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.woulfai.mobile",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "WoulfAI needs microphone access to record sales meetings.",
+        "NSCameraUsageDescription": "WoulfAI needs camera access to capture receipt photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#06080D"
+      },
+      "package": "com.woulfai.mobile",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-av",
+      "expo-camera",
+      "expo-image-picker",
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "21913222-7187-441c-9b6b-2ea1be7b4ab0"
+      }
+    }
+  }
+}
